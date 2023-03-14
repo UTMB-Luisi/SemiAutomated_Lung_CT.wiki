@@ -1,0 +1,8 @@
+Welcome to the SemiAutomated_Lung_CT wiki!
+
+
+Computed Tomography (CT) is a standard clinical tool utilized to diagnose known lung pathologies based on established grading methods. However, for preclinical trials and toxicity investigations in animal models, more comprehensive datasets are typically needed to determine discriminative features between experimental treatments, which oftentimes require analysis of multiple images and their associated differential quantification using manual segmentation methods. Furthermore, for manual segmentation of image data, three or more readers is the gold standard of analysis, but this requirement can be time-consuming and inefficient, depending on variability due to reader bias. In previous papers, microCT image manual segmentation was a valuable tool for assessment of lung pathology in several animal models; however, the manual segmentation approach and the commercial software used was typically a major rate-limiting step. To improve the efficiency, the semi-manual segmentation method was streamlined, and a semi-automated segmentation process was developed to produce:
+* Quantifiable segmentations that may be applied to both manual and semi-automated analysis methods for assessing experimental injury and toxicity models,
+* Deterministic results: the semi-automated method is an unbiased and parameter free process, thereby reducing reader variance, 
+* Efficiency through automation, which reduces user time and increases throughput in data analysis,
+* Cost-Effectiveness: these methods are portable, have low computational resource demand, are freely available, and cross-platform, being based on the open-source ImageJ program.
