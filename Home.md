@@ -1,7 +1,20 @@
-Computed Tomography (CT) is a standard clinical tool used to diagnose known tissue pathologies based on established grading methods. For preclinical trials and toxicity investigations, more comprehensive datasets are typically needed to determine discriminative tissue features. While manual segmentation image analysis is the gold standard, it is time consuming and can be inefficient, depending on observer bias and experience.  In our previous work, the CT segmentation approach was a valuable tool for assessment of the progression of lung pathology; however, the manual segmentation and commercial software used was typically a major rate limiting step due to a lack of simple automation. To improve the efficiency, the semi-manual segmentation method was streamlined, and a semi-automated segmentation process using the open-source ImageJ program was developed to produce: 1) Quantifiable segmentations comparable with the manual method; 2) Deterministic results that reduced variance and were unbiased 3) Efficiency enhancement, and 4) Multi-Platform Cost effectiveness. 
-Intratracheal administration of bleomycin was used to reliably induce lung injury and tissue changes measurable with CT imaging in C57Bl6/J mice. Total lung tissue volume measurement averaged 2520±321 mm3 in Naïve mice (n=23) and 2498±45 with intratracheal PBS (n=5; n.s.). Bleomycin exposure (n=9) significantly altered the lung tissue size distribution, averaging 1637±212 mm3 (P<0.05 vs. both naïve and PBS groups). Deviance of the semi-automated method from the manual method was found to average less than 5% across all analysts (n=6). Linear regression comparing data of the semi-automated method with the manual method obtained a slope near 1 (0.95), and intercept near 0 (0.01), and Pearson’s r = 0.95. Time on task for each analyst was reduced from an average range of 5-20 min per slice with the manual method to less than 5 min per whole lung volume (~500 slices) using the semi-automated method. 
-We conclude that the semi-automated method can: 
-1. reliably quantify differences between controls and experimental lung injury models, 
-2. deliver deterministic results using an unbiased and parameter free process with reduced user variance, 
-3. reduce user time-on-task and increase throughput in data analysis, and 
-4. offer a portable and cross-platform approach based on the ImageJ macro.
+# Semi-automated micro-computed tomography lung segmentation and analysis in mouse models
+
+[Published in MethodsX](https://methods-x.com/article/S2215-0161(23)00197-8/fulltext)
+
+
+***
+
+
+Computed Tomography (CT) is a standard clinical tool utilized to diagnose known lung pathologies based on established grading methods. However, for preclinical trials and toxicity investigations in animal models, more comprehensive datasets are typically needed to determine discriminative features between experimental treatments, which oftentimes require analysis of multiple images and their associated differential quantification using manual segmentation methods. Furthermore, for manual segmentation of image data, three or more readers is the gold standard of analysis, but this requirement can be time-consuming and inefficient, depending on variability due to reader bias. In previous papers, microCT image manual segmentation was a valuable tool for assessment of lung pathology in several animal models; however, the manual segmentation approach and the commercial software used was typically a major rate-limiting step. To improve the efficiency, the semi-manual segmentation method was streamlined, and a semi-automated segmentation process was developed to produce:
+
+* Quantifiable segmentations: using manual and semi-automated analysis methods for assessing experimental injury and toxicity models,
+* Deterministic results and efficiency through automation in an unbiased and parameter free process, thereby reducing reader variance, user time, and increases throughput in data analysis,
+* Cost-Effectiveness: portable with low computational resource demand, based on a cross-platform open-source ImageJ program.
+
+
+***
+
+
+# Suggested Citation 
+<div class="csl-entry">Luisi, J. D., Lin, J. L., Ochoa, L. F., McAuley, R. J., Tanner, M. G., Alfarawati, O., Wright, C. W., Vargas, G., Motamedi, M., &#38; Ameredes, B. T. (2023). Semi-automated micro-computed tomography lung segmentation and analysis in mouse models. <i>MethodsX</i>, <i>10</i>, 102198. https://doi.org/10.1016/j.mex.2023.102198</div> 
